@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: sevgilimga-maktub
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
